@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="PlayingGameSwiftDataAPI/models/Localizable.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="16.3" build-num="16E140"/>
+    </header>
+    <body>
+      <trans-unit id="%lld" xml:space="preserve">
+        <source>%lld</source>
+        <target state="new">%lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="At %@" xml:space="preserve">
+        <source>At %@</source>
+        <target state="new">At %@</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bienvenue au jeu de calcul" xml:space="preserve">
+        <source>Bienvenue au jeu de calcul</source>
+        <target state="new">Bienvenue au jeu de calcul</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Clear All data" xml:space="preserve">
+        <source>Clear All data</source>
+        <target state="new">Clear All data</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Commencer" xml:space="preserve">
+        <source>Commencer</source>
+        <target state="new">Commencer</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Dark Mode" xml:space="preserve">
+        <source>Dark Mode</source>
+        <target state="new">Dark Mode</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Games" xml:space="preserve">
+        <source>Games</source>
+        <target state="new">Games</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Jeu terminé!" xml:space="preserve">
+        <source>Jeu terminé!</source>
+        <target state="new">Jeu terminé!</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Question %lld sur %lld" xml:space="preserve">
+        <source>Question %1$lld sur %2$lld</source>
+        <target state="new">Question %1$lld sur %2$lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Recommencer" xml:space="preserve">
+        <source>Recommencer</source>
+        <target state="new">Recommencer</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Score final: %lld/%lld" xml:space="preserve">
+        <source>Score final: %1$lld/%2$lld</source>
+        <target state="new">Score final: %1$lld/%2$lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Score:%lld" xml:space="preserve">
+        <source>Score:%lld</source>
+        <target state="new">Score:%lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Scores" xml:space="preserve">
+        <source>Scores</source>
+        <target state="new">Scores</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Temps restant: %lld" xml:space="preserve">
+        <source>Temps restant: %lld</source>
+        <target state="new">Temps restant: %lld</target>
+        <note/>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="PlayingGameSwiftDataAPI/models/PlayingGameSwiftDataAPI-InfoPlist.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="16.3" build-num="16E140"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>PlayingGameSwiftDataAPI</source>
+        <target state="new">PlayingGameSwiftDataAPI</target>
+        <note>Bundle name</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,62 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld" : {
+
+    },
+    "At %@" : {
+
+    },
+    "Bienvenue au jeu de calcul" : {
+
+    },
+    "Clear All data" : {
+
+    },
+    "Commencer" : {
+
+    },
+    "Dark Mode" : {
+
+    },
+    "Games" : {
+
+    },
+    "Jeu terminé!" : {
+
+    },
+    "Question %lld sur %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Question %1$lld sur %2$lld"
+          }
+        }
+      }
+    },
+    "Recommencer" : {
+
+    },
+    "Score final: %lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Score final: %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "Score:%lld" : {
+
+    },
+    "Scores" : {
+
+    },
+    "Temps restant: %lld" : {
+
+    }
+  },
+  "version" : "1.0"
+}
